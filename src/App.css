@@ -1,0 +1,29 @@
+/* App Global Styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app--loading {
+  overflow: hidden;
+  height: 100vh;
+}
+
+.app--loaded {
+  animation: appReveal 0.8s ease;
+}
+
+@keyframes appReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+main {
+  flex: 1;
+}

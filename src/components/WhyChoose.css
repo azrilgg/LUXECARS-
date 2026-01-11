@@ -1,0 +1,210 @@
+/* =========================================
+   WHY CHOOSE - THE DIFFERENCE
+   ========================================= */
+
+.why-choose {
+    position: relative;
+    background: var(--charcoal);
+    overflow: hidden;
+}
+
+.why-choose__bg {
+    position: absolute;
+    inset: 0;
+}
+
+.why-choose__bg-image {
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1920&q=80') center/cover;
+    opacity: 0.08;
+}
+
+.why-choose__bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, var(--charcoal) 40%, transparent 100%);
+}
+
+/* Content */
+.why-choose__content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.why-choose__content.visible .why-choose__reason {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Info */
+.why-choose__info {
+    position: relative;
+}
+
+.why-choose__title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.why-choose__desc {
+    font-size: 1.1rem;
+    color: var(--gray-light);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Badges */
+.why-choose__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.why-choose__badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    background: rgba(26, 26, 26, 0.8);
+    border: 1px solid rgba(201, 169, 98, 0.2);
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+}
+
+.why-choose__badge:hover {
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.why-choose__badge-icon {
+    font-size: 1.25rem;
+}
+
+.why-choose__badge-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--gray-light);
+}
+
+/* CTA */
+.why-choose__cta {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Reasons Grid */
+.why-choose__reasons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.why-choose__reason {
+    padding: 2rem;
+    background: linear-gradient(145deg, rgba(42, 42, 42, 0.5) 0%, rgba(26, 26, 26, 0.7) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-xl);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.why-choose__reason:hover {
+    border-color: rgba(201, 169, 98, 0.3);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.why-choose__reason-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.why-choose__reason-number {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 800;
+    color: rgba(201, 169, 98, 0.15);
+    line-height: 1;
+}
+
+.why-choose__reason-stat {
+    text-align: right;
+}
+
+.why-choose__reason-stat-value {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.why-choose__reason-stat-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gray);
+}
+
+.why-choose__reason-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.75rem;
+}
+
+.why-choose__reason-desc {
+    font-size: 0.9rem;
+    color: var(--gray);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .why-choose__content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .why-choose__bg-overlay {
+        background: linear-gradient(180deg, var(--charcoal) 0%, rgba(26, 26, 26, 0.95) 100%);
+    }
+}
+
+@media (max-width: 768px) {
+    .why-choose__reasons {
+        grid-template-columns: 1fr;
+    }
+
+    .why-choose__cta {
+        flex-direction: column;
+    }
+
+    .why-choose__cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .why-choose__badges {
+        flex-direction: column;
+    }
+
+    .why-choose__reason {
+        padding: 1.5rem;
+    }
+}
