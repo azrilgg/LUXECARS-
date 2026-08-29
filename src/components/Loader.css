@@ -235,8 +235,6 @@
 .loader__brand-text {
     display: flex;
     color: var(--white);
-    right: 25%;
-    transform: translateX(25%);
 }
 
 .loader__brand-text--gold {
