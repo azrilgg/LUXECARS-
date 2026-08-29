@@ -76,7 +76,7 @@ const Loader = ({ onComplete }) => {
                 {/* Brand Name */}
                 <div className={`loader__brand ${phase >= 2 ? 'active' : ''}`}>
                     <span className="loader__brand-text">
-                        {'LUXECARS'.split('').map((char, i) => (
+                        {'LUXE'.split('').map((char, i) => (
                             <span key={i} className="loader__char" style={{ animationDelay: `${i * 0.1}s` }}>
                                 {char}
                             </span>
